@@ -1,0 +1,17 @@
+{
+  "credit": "Written by Thomas Conway.",
+  "sessions": [
+    {
+      "id": "openclaw-loop",
+      "file": "openclaw-loop.json",
+      "title": "Qwen, inside the fence",
+      "provenance": "openclaw-openshell"
+    },
+    {
+      "id": "registry-advisory",
+      "file": "registry-advisory.json",
+      "title": "Registry advisory, night shift",
+      "provenance": "openshell"
+    }
+  ]
+}

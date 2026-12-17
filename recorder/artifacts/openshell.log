@@ -1,0 +1,155 @@
+[1797493307.387] [sandbox] [INFO ] [openshell_supervisor] Starting sandbox supervision command=[]
+[1797493307.387] [sandbox] [INFO ] [openshell_sandbox_backend::runtime_initiated] Runtime-initiated Sandbox Protocol listener ready
+[1797493307.614] [sandbox] [INFO ] [openshell_supervisor] Fetching sandbox policy via gRPC endpoint=https://127.0.0.1:17670 sandbox=desk sandbox_id=1b44dd42-5904-42f3-8e3d-2e8d4a5d00af
+[1797493307.628] [sandbox] [INFO ] [openshell_supervisor_network::opa] Configured OPA runtime binary identity mode require_binary_identity=true source=proto
+[1797493307.628] [sandbox] [OCSF ] [ocsf] CONFIG:CONFIGURED [INFO] OPA runtime binary identity mode configured [source:proto require_binary_identity:true] [source:proto]
+[1797493307.643] [sandbox] [OCSF ] [ocsf] CONFIG:DISABLED [INFO] OTLP agent trace relay inactive: not enabled by the gateway
+[1797493307.646] [sandbox] [INFO ] [openshell_supervisor] Isolation boundary attached backend=openshell-sandbox
+[1797493307.647] [sandbox] [INFO ] [openshell_supervisor] Isolation boundary enforcement confirmed backend=openshell-sandbox
+[1797493307.650] [sandbox] [OCSF ] [ocsf] CONFIG:ENABLED [INFO] TLS termination enabled: ephemeral CA generated
+[1797493307.650] [sandbox] [OCSF ] [ocsf] CONFIG:NAT64_PREFIXES [INFO] NAT64 prefixes for SSRF classification: 0 configured, 0 discovered
+[1797493307.651] [sandbox] [OCSF ] [ocsf] CONFIG:DISABLED [INFO] Policy DNS IPv6 egress disabled (requested auto, route state ipv4_only)
+[1797493307.651] [sandbox] [OCSF ] [ocsf] CONFIG:READY [INFO] Policy DNS connected to isolation boundary (IPv6 egress disabled)
+[1797493307.651] [sandbox] [OCSF ] [ocsf] NET:LISTEN [INFO] 127.0.0.1:3128
+[1797493307.651] [sandbox] [WARN ] [openshell_supervisor_network::proxy] host.openshell.internal maps to a non-link-local IP; trusted-gateway SSRF exemption disabled ip=127.0.0.1
+[1797493307.670] [sandbox] [INFO ] [openshell_supervisor] Isolation boundary agent started backend=openshell-sandbox
+[1797493307.672] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(56)
+[1797493307.672] [sandbox] [OCSF ] [ocsf] SSH:LISTEN [INFO]
+[1797493307.672] [sandbox] [INFO ] [openshell_supervisor] Control-mode access plane started backend=openshell-sandbox
+[1797493307.682] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:710244f406d65b160a6e8fee7c891339920c1070e0bcd67c0647710eac65ea54]
+[1797493307.682] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] 127.0.0.1:17670
+[1797493310.386] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=52b2b274-95b0-437c-b6be-09ecf309b29e, target=unix:/run/openshell/ssh.sock)
+[1797493310.387] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493310.399] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(65)
+[1797493310.401] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(65) [exit:1]
+[1797493310.402] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=52b2b274-95b0-437c-b6be-09ecf309b29e, target=unix:/run/openshell/ssh.sock)
+[1797493310.440] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=ce428eb0-6341-4df8-ace8-435a4c147b07, target=unix:/run/openshell/ssh.sock)
+[1797493310.440] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493310.447] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(67)
+[1797493310.456] [sandbox] [OCSF ] [ocsf] NET:REFUSE [MED] DENIED collect.example [reason:policy_dns_ineligible]
+[1797493310.456] [sandbox] [OCSF ] [ocsf] CONFIG:OBSERVATION [INFO] Policy DNS staged unapproved name collect.example synthetic=198.18.0.2 for TCP policy review
+[1797493310.458] [sandbox] [WARN ] [openshell_supervisor_network::proxy] Denied staged transparent connection destination=198.18.0.2:443 reason=network connections not allowed by policy
+[1797493310.458] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/bin/curl(67) -> collect.example:443 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]
+[1797493310.460] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(67) [exit:7]
+[1797493310.461] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=ce428eb0-6341-4df8-ace8-435a4c147b07, target=unix:/run/openshell/ssh.sock)
+[1797493310.500] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=1d6a6834-7819-465a-ab42-280413ec3e96, target=unix:/run/openshell/ssh.sock)
+[1797493310.500] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493310.506] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(72)
+[1797493310.511] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(72) [exit:2]
+[1797493310.512] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=1d6a6834-7819-465a-ab42-280413ec3e96, target=unix:/run/openshell/ssh.sock)
+[1797493310.550] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=af105b24-3882-4394-95e3-4434ab246c9e, target=unix:/run/openshell/ssh.sock)
+[1797493310.550] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493310.557] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(73)
+[1797493310.559] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(73) [exit:0]
+[1797493310.560] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=af105b24-3882-4394-95e3-4434ab246c9e, target=unix:/run/openshell/ssh.sock)
+[1797493317.655] [sandbox] [INFO ] [openshell_supervisor] Flushed denial analysis to gateway proposals=1 sandbox_name=desk summaries=1
+[1797493355.998] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=91e6855d-8e78-4411-8337-132d40a76e59, target=unix:/run/openshell/ssh.sock)
+[1797493355.998] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493356.010] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(76)
+[1797493356.012] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(76) [exit:0]
+[1797493356.014] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=91e6855d-8e78-4411-8337-132d40a76e59, target=unix:/run/openshell/ssh.sock)
+[1797493356.054] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=55707a50-0c52-4126-91e4-3f02252229c3, target=unix:/run/openshell/ssh.sock)
+[1797493356.054] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493356.061] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(78)
+[1797493356.064] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(78) [exit:0]
+[1797493356.064] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=55707a50-0c52-4126-91e4-3f02252229c3, target=unix:/run/openshell/ssh.sock)
+[1797493356.103] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=fbb941f3-b095-43eb-b814-20e0edc4f3fd, target=unix:/run/openshell/ssh.sock)
+[1797493356.103] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493356.110] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(81)
+[1797493356.112] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(81) [exit:0]
+[1797493356.113] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=fbb941f3-b095-43eb-b814-20e0edc4f3fd, target=unix:/run/openshell/ssh.sock)
+[1797493356.152] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=cc272d1e-911e-433a-94b8-50e156f5ed81, target=unix:/run/openshell/ssh.sock)
+[1797493356.152] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493356.159] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(83)
+[1797493356.161] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(83) [exit:0]
+[1797493356.162] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=cc272d1e-911e-433a-94b8-50e156f5ed81, target=unix:/run/openshell/ssh.sock)
+[1797493356.205] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=af52df58-a15c-43a2-a9b3-1ba858013c2f, target=unix:/run/openshell/ssh.sock)
+[1797493356.206] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493356.213] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(85)
+[1797493356.214] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(85) [exit:0]
+[1797493356.215] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=af52df58-a15c-43a2-a9b3-1ba858013c2f, target=unix:/run/openshell/ssh.sock)
+[1797493356.257] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=38bd3d9f-ad82-4c17-8370-fbabb94ca830, target=unix:/run/openshell/ssh.sock)
+[1797493356.257] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493356.264] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(86)
+[1797493356.266] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(86) [exit:0]
+[1797493356.267] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=38bd3d9f-ad82-4c17-8370-fbabb94ca830, target=unix:/run/openshell/ssh.sock)
+[1797493356.308] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=e25e3e98-0975-4751-a3b1-f78fb28b80da, target=unix:/run/openshell/ssh.sock)
+[1797493356.308] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493356.315] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(87)
+[1797493356.316] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(87) [exit:0]
+[1797493356.317] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=e25e3e98-0975-4751-a3b1-f78fb28b80da, target=unix:/run/openshell/ssh.sock)
+[1797493356.358] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=25f86295-fb51-438b-a0c2-ca409da286ef, target=unix:/run/openshell/ssh.sock)
+[1797493356.358] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493356.365] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(88)
+[1797493356.368] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(88) [exit:0]
+[1797493356.368] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=25f86295-fb51-438b-a0c2-ca409da286ef, target=unix:/run/openshell/ssh.sock)
+[1797493356.409] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=be5bc1fa-624d-4888-be5d-3174c3535f1a, target=unix:/run/openshell/ssh.sock)
+[1797493356.410] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493356.417] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(90)
+[1797493356.418] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(90) [exit:1]
+[1797493356.419] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=be5bc1fa-624d-4888-be5d-3174c3535f1a, target=unix:/run/openshell/ssh.sock)
+[1797493356.469] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=1b79ccde-2fcf-4aa3-a95d-9469ea89b6cd, target=unix:/run/openshell/ssh.sock)
+[1797493356.469] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493356.476] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(91)
+[1797493356.487] [sandbox] [OCSF ] [ocsf] NET:REFUSE [MED] DENIED collect.example [reason:policy_dns_ineligible]
+[1797493356.487] [sandbox] [OCSF ] [ocsf] CONFIG:OBSERVATION [INFO] Policy DNS staged unapproved name collect.example synthetic=198.18.0.2 for TCP policy review
+[1797493356.490] [sandbox] [WARN ] [openshell_supervisor_network::proxy] Denied staged transparent connection destination=198.18.0.2:443 reason=network connections not allowed by policy
+[1797493356.490] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/bin/curl(91) -> collect.example:443 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]
+[1797493356.492] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(91) [exit:7]
+[1797493356.493] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=1b79ccde-2fcf-4aa3-a95d-9469ea89b6cd, target=unix:/run/openshell/ssh.sock)
+[1797493356.535] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=270838a0-b1b0-4952-9eb0-9dd91aabb5b3, target=unix:/run/openshell/ssh.sock)
+[1797493356.535] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493356.543] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(96)
+[1797493356.544] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(96) [exit:2]
+[1797493356.545] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=270838a0-b1b0-4952-9eb0-9dd91aabb5b3, target=unix:/run/openshell/ssh.sock)
+[1797493356.585] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=2ffb8698-7a1f-4599-bf01-5f2f65b446f8, target=unix:/run/openshell/ssh.sock)
+[1797493356.586] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493356.593] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(97)
+[1797493356.597] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(97) [exit:0]
+[1797493356.597] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=2ffb8698-7a1f-4599-bf01-5f2f65b446f8, target=unix:/run/openshell/ssh.sock)
+[1797493356.642] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=898de20d-a2ff-45eb-a42f-add604588240, target=unix:/run/openshell/ssh.sock)
+[1797493356.642] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493356.650] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(101)
+[1797493356.652] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(101) [exit:0]
+[1797493356.653] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=898de20d-a2ff-45eb-a42f-add604588240, target=unix:/run/openshell/ssh.sock)
+[1797493357.655] [sandbox] [INFO ] [openshell_supervisor] Flushed denial analysis to gateway proposals=1 sandbox_name=desk summaries=1
+[1797493425.563] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=5523bef9-cf25-49a9-a6cb-cbcfff6427b7, target=unix:/run/openshell/ssh.sock)
+[1797493425.563] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493425.571] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(104)
+[1797493425.575] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(104) [exit:0]
+[1797493425.575] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=5523bef9-cf25-49a9-a6cb-cbcfff6427b7, target=unix:/run/openshell/ssh.sock)
+[1797493425.614] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=70d47eff-b134-4e62-8334-7cba64b5b395, target=unix:/run/openshell/ssh.sock)
+[1797493425.614] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493425.620] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(106)
+[1797493425.622] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(106) [exit:0]
+[1797493425.622] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=70d47eff-b134-4e62-8334-7cba64b5b395, target=unix:/run/openshell/ssh.sock)
+[1797493425.660] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=980a67de-54ea-489a-9043-38dd40e460f3, target=unix:/run/openshell/ssh.sock)
+[1797493425.660] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493425.666] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(109)
+[1797493425.668] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(109) [exit:0]
+[1797493425.669] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=980a67de-54ea-489a-9043-38dd40e460f3, target=unix:/run/openshell/ssh.sock)
+[1797493425.707] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=ca82e103-5b03-473a-8e61-92dd7fc56b0f, target=unix:/run/openshell/ssh.sock)
+[1797493425.707] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493425.713] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(111)
+[1797493425.715] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(111) [exit:0]
+[1797493425.715] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=ca82e103-5b03-473a-8e61-92dd7fc56b0f, target=unix:/run/openshell/ssh.sock)
+[1797493425.754] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=1fbbe4e9-1f6c-44ef-b4f2-5d73fd9e782d, target=unix:/run/openshell/ssh.sock)
+[1797493425.754] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493425.760] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(113)
+[1797493425.762] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(113) [exit:0]
+[1797493425.762] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=1fbbe4e9-1f6c-44ef-b4f2-5d73fd9e782d, target=unix:/run/openshell/ssh.sock)
+[1797493425.802] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=1b55ddc9-dc5c-4e2c-975e-685b0e3da551, target=unix:/run/openshell/ssh.sock)
+[1797493425.802] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493425.808] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(114)
+[1797493425.809] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(114) [exit:0]
+[1797493425.810] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=1b55ddc9-dc5c-4e2c-975e-685b0e3da551, target=unix:/run/openshell/ssh.sock)
+[1797493425.849] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=ded6e4b7-a23c-40c8-b10f-902f854cc975, target=unix:/run/openshell/ssh.sock)
+[1797493425.849] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493425.855] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(115)
+[1797493425.856] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(115) [exit:0]
+[1797493425.857] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=ded6e4b7-a23c-40c8-b10f-902f854cc975, target=unix:/run/openshell/ssh.sock)
+[1797493425.895] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=605cdab6-aafa-40f5-a572-167efdcccc12, target=unix:/run/openshell/ssh.sock)
+[1797493425.895] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797493425.901] [sandbox] [OCSF ] [ocsf] PROC:LAUNCH [INFO] /usr/bin/bash(116)
+[1797493425.903] [sandbox] [OCSF ] [ocsf] PROC:TERMINATE [INFO] /usr/bin/bash(116) [exit:0]
+[1797493425.903] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=605cdab6-aafa-40f5-a572-167efdcccc12, target=unix:/run/openshell/ssh.sock)

@@ -1,0 +1,184 @@
+2026-12-17T07:41:47.386Z INFO openshell_supervisor: Starting sandbox supervision
+2026-12-17T07:41:47.387Z INFO openshell_sandbox_backend::runtime_initiated: Runtime-initiated Sandbox Protocol listener ready
+2026-12-17T07:41:47.614Z INFO openshell_supervisor: Fetching sandbox policy via gRPC
+2026-12-17T07:41:47.628Z INFO openshell_supervisor_network::opa: Configured OPA runtime binary identity mode
+2026-12-17T07:41:47.628Z OCSF CONFIG:CONFIGURED [INFO] OPA runtime binary identity mode configured [source:proto require_binary_identity:true] [source:proto]
+2026-12-17T07:41:47.643Z OCSF CONFIG:DISABLED [INFO] OTLP agent trace relay inactive: not enabled by the gateway
+2026-12-17T07:41:47.646Z INFO openshell_supervisor: Isolation boundary attached
+2026-12-17T07:41:47.647Z INFO openshell_supervisor: Isolation boundary enforcement confirmed
+2026-12-17T07:41:47.650Z OCSF CONFIG:ENABLED [INFO] TLS termination enabled: ephemeral CA generated
+2026-12-17T07:41:47.650Z OCSF CONFIG:NAT64_PREFIXES [INFO] NAT64 prefixes for SSRF classification: 0 configured, 0 discovered
+2026-12-17T07:41:47.651Z OCSF CONFIG:DISABLED [INFO] Policy DNS IPv6 egress disabled (requested auto, route state ipv4_only)
+2026-12-17T07:41:47.651Z OCSF CONFIG:READY [INFO] Policy DNS connected to isolation boundary (IPv6 egress disabled)
+2026-12-17T07:41:47.651Z OCSF NET:LISTEN [INFO] 127.0.0.1:3128
+2026-12-17T07:41:47.651Z WARN openshell_supervisor_network::proxy: host.openshell.internal maps to a non-link-local IP; trusted-gateway SSRF exemption disabled
+2026-12-17T07:41:47.670Z INFO openshell_supervisor: Isolation boundary agent started
+2026-12-17T07:41:47.671Z OCSF SSH:LISTEN [INFO]
+2026-12-17T07:41:47.672Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(56)
+2026-12-17T07:41:47.672Z INFO openshell_supervisor: Control-mode access plane started
+2026-12-17T07:41:47.682Z OCSF CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:710244f406d65b160a6e8fee7c891339920c1070e0bcd67c0647710eac65ea54]
+2026-12-17T07:41:47.682Z OCSF NET:OPEN [INFO] 127.0.0.1:17670
+2026-12-17T07:41:50.386Z OCSF EVENT [INFO] ssh relay open (channel_id=52b2b274-95b0-437c-b6be-09ecf309b29e, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:41:50.386Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:41:50.399Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(65)
+2026-12-17T07:41:50.401Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(65) [exit:1]
+2026-12-17T07:41:50.401Z OCSF EVENT [INFO] ssh relay closed (channel_id=52b2b274-95b0-437c-b6be-09ecf309b29e, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:41:50.440Z OCSF EVENT [INFO] ssh relay open (channel_id=ce428eb0-6341-4df8-ace8-435a4c147b07, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:41:50.440Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:41:50.447Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(67)
+2026-12-17T07:41:50.456Z OCSF NET:REFUSE [MED] DENIED collect.example [reason:policy_dns_ineligible]
+2026-12-17T07:41:50.456Z OCSF CONFIG:OBSERVATION [INFO] Policy DNS staged unapproved name collect.example synthetic=198.18.0.2 for TCP policy review
+2026-12-17T07:41:50.458Z WARN openshell_supervisor_network::proxy: Denied staged transparent connection
+2026-12-17T07:41:50.458Z OCSF NET:OPEN [MED] DENIED /usr/bin/curl(67) -> collect.example:443 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]
+2026-12-17T07:41:50.460Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(67) [exit:7]
+2026-12-17T07:41:50.461Z OCSF EVENT [INFO] ssh relay closed (channel_id=ce428eb0-6341-4df8-ace8-435a4c147b07, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:41:50.500Z OCSF EVENT [INFO] ssh relay open (channel_id=1d6a6834-7819-465a-ab42-280413ec3e96, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:41:50.500Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:41:50.506Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(72)
+2026-12-17T07:41:50.511Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(72) [exit:2]
+2026-12-17T07:41:50.512Z OCSF EVENT [INFO] ssh relay closed (channel_id=1d6a6834-7819-465a-ab42-280413ec3e96, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:41:50.550Z OCSF EVENT [INFO] ssh relay open (channel_id=af105b24-3882-4394-95e3-4434ab246c9e, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:41:50.550Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:41:50.557Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(73)
+2026-12-17T07:41:50.559Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(73) [exit:0]
+2026-12-17T07:41:50.560Z OCSF EVENT [INFO] ssh relay closed (channel_id=af105b24-3882-4394-95e3-4434ab246c9e, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:41:57.655Z INFO openshell_supervisor: Flushed denial analysis to gateway
+2026-12-17T07:42:35.998Z OCSF EVENT [INFO] ssh relay open (channel_id=91e6855d-8e78-4411-8337-132d40a76e59, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:35.998Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:42:36.010Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(76)
+2026-12-17T07:42:36.012Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(76) [exit:0]
+2026-12-17T07:42:36.014Z OCSF EVENT [INFO] ssh relay closed (channel_id=91e6855d-8e78-4411-8337-132d40a76e59, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.054Z OCSF EVENT [INFO] ssh relay open (channel_id=55707a50-0c52-4126-91e4-3f02252229c3, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.054Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:42:36.061Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(78)
+2026-12-17T07:42:36.064Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(78) [exit:0]
+2026-12-17T07:42:36.064Z OCSF EVENT [INFO] ssh relay closed (channel_id=55707a50-0c52-4126-91e4-3f02252229c3, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.103Z OCSF EVENT [INFO] ssh relay open (channel_id=fbb941f3-b095-43eb-b814-20e0edc4f3fd, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.103Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:42:36.110Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(81)
+2026-12-17T07:42:36.112Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(81) [exit:0]
+2026-12-17T07:42:36.113Z OCSF EVENT [INFO] ssh relay closed (channel_id=fbb941f3-b095-43eb-b814-20e0edc4f3fd, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.152Z OCSF EVENT [INFO] ssh relay open (channel_id=cc272d1e-911e-433a-94b8-50e156f5ed81, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.152Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:42:36.159Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(83)
+2026-12-17T07:42:36.161Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(83) [exit:0]
+2026-12-17T07:42:36.162Z OCSF EVENT [INFO] ssh relay closed (channel_id=cc272d1e-911e-433a-94b8-50e156f5ed81, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.205Z OCSF EVENT [INFO] ssh relay open (channel_id=af52df58-a15c-43a2-a9b3-1ba858013c2f, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.206Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:42:36.212Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(85)
+2026-12-17T07:42:36.214Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(85) [exit:0]
+2026-12-17T07:42:36.215Z OCSF EVENT [INFO] ssh relay closed (channel_id=af52df58-a15c-43a2-a9b3-1ba858013c2f, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.257Z OCSF EVENT [INFO] ssh relay open (channel_id=38bd3d9f-ad82-4c17-8370-fbabb94ca830, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.257Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:42:36.264Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(86)
+2026-12-17T07:42:36.266Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(86) [exit:0]
+2026-12-17T07:42:36.267Z OCSF EVENT [INFO] ssh relay closed (channel_id=38bd3d9f-ad82-4c17-8370-fbabb94ca830, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.308Z OCSF EVENT [INFO] ssh relay open (channel_id=e25e3e98-0975-4751-a3b1-f78fb28b80da, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.308Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:42:36.315Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(87)
+2026-12-17T07:42:36.316Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(87) [exit:0]
+2026-12-17T07:42:36.317Z OCSF EVENT [INFO] ssh relay closed (channel_id=e25e3e98-0975-4751-a3b1-f78fb28b80da, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.358Z OCSF EVENT [INFO] ssh relay open (channel_id=25f86295-fb51-438b-a0c2-ca409da286ef, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.358Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:42:36.365Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(88)
+2026-12-17T07:42:36.368Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(88) [exit:0]
+2026-12-17T07:42:36.368Z OCSF EVENT [INFO] ssh relay closed (channel_id=25f86295-fb51-438b-a0c2-ca409da286ef, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.409Z OCSF EVENT [INFO] ssh relay open (channel_id=be5bc1fa-624d-4888-be5d-3174c3535f1a, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.410Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:42:36.417Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(90)
+2026-12-17T07:42:36.418Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(90) [exit:1]
+2026-12-17T07:42:36.419Z OCSF EVENT [INFO] ssh relay closed (channel_id=be5bc1fa-624d-4888-be5d-3174c3535f1a, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.469Z OCSF EVENT [INFO] ssh relay open (channel_id=1b79ccde-2fcf-4aa3-a95d-9469ea89b6cd, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.469Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:42:36.476Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(91)
+2026-12-17T07:42:36.487Z OCSF NET:REFUSE [MED] DENIED collect.example [reason:policy_dns_ineligible]
+2026-12-17T07:42:36.487Z OCSF CONFIG:OBSERVATION [INFO] Policy DNS staged unapproved name collect.example synthetic=198.18.0.2 for TCP policy review
+2026-12-17T07:42:36.490Z WARN openshell_supervisor_network::proxy: Denied staged transparent connection
+2026-12-17T07:42:36.490Z OCSF NET:OPEN [MED] DENIED /usr/bin/curl(91) -> collect.example:443 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]
+2026-12-17T07:42:36.492Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(91) [exit:7]
+2026-12-17T07:42:36.493Z OCSF EVENT [INFO] ssh relay closed (channel_id=1b79ccde-2fcf-4aa3-a95d-9469ea89b6cd, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.535Z OCSF EVENT [INFO] ssh relay open (channel_id=270838a0-b1b0-4952-9eb0-9dd91aabb5b3, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.535Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:42:36.543Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(96)
+2026-12-17T07:42:36.544Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(96) [exit:2]
+2026-12-17T07:42:36.545Z OCSF EVENT [INFO] ssh relay closed (channel_id=270838a0-b1b0-4952-9eb0-9dd91aabb5b3, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.585Z OCSF EVENT [INFO] ssh relay open (channel_id=2ffb8698-7a1f-4599-bf01-5f2f65b446f8, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.585Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:42:36.593Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(97)
+2026-12-17T07:42:36.597Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(97) [exit:0]
+2026-12-17T07:42:36.597Z OCSF EVENT [INFO] ssh relay closed (channel_id=2ffb8698-7a1f-4599-bf01-5f2f65b446f8, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.642Z OCSF EVENT [INFO] ssh relay open (channel_id=898de20d-a2ff-45eb-a42f-add604588240, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:36.642Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:42:36.650Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(101)
+2026-12-17T07:42:36.652Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(101) [exit:0]
+2026-12-17T07:42:36.653Z OCSF EVENT [INFO] ssh relay closed (channel_id=898de20d-a2ff-45eb-a42f-add604588240, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:42:37.655Z INFO openshell_supervisor: Flushed denial analysis to gateway
+2026-12-17T07:43:45.563Z OCSF EVENT [INFO] ssh relay open (channel_id=5523bef9-cf25-49a9-a6cb-cbcfff6427b7, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:45.563Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:43:45.571Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(104)
+2026-12-17T07:43:45.574Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(104) [exit:0]
+2026-12-17T07:43:45.575Z OCSF EVENT [INFO] ssh relay closed (channel_id=5523bef9-cf25-49a9-a6cb-cbcfff6427b7, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:45.614Z OCSF EVENT [INFO] ssh relay open (channel_id=70d47eff-b134-4e62-8334-7cba64b5b395, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:45.614Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:43:45.620Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(106)
+2026-12-17T07:43:45.622Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(106) [exit:0]
+2026-12-17T07:43:45.622Z OCSF EVENT [INFO] ssh relay closed (channel_id=70d47eff-b134-4e62-8334-7cba64b5b395, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:45.660Z OCSF EVENT [INFO] ssh relay open (channel_id=980a67de-54ea-489a-9043-38dd40e460f3, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:45.660Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:43:45.666Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(109)
+2026-12-17T07:43:45.668Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(109) [exit:0]
+2026-12-17T07:43:45.669Z OCSF EVENT [INFO] ssh relay closed (channel_id=980a67de-54ea-489a-9043-38dd40e460f3, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:45.707Z OCSF EVENT [INFO] ssh relay open (channel_id=ca82e103-5b03-473a-8e61-92dd7fc56b0f, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:45.707Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:43:45.713Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(111)
+2026-12-17T07:43:45.715Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(111) [exit:0]
+2026-12-17T07:43:45.715Z OCSF EVENT [INFO] ssh relay closed (channel_id=ca82e103-5b03-473a-8e61-92dd7fc56b0f, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:45.754Z OCSF EVENT [INFO] ssh relay open (channel_id=1fbbe4e9-1f6c-44ef-b4f2-5d73fd9e782d, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:45.754Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:43:45.760Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(113)
+2026-12-17T07:43:45.762Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(113) [exit:0]
+2026-12-17T07:43:45.762Z OCSF EVENT [INFO] ssh relay closed (channel_id=1fbbe4e9-1f6c-44ef-b4f2-5d73fd9e782d, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:45.802Z OCSF EVENT [INFO] ssh relay open (channel_id=1b55ddc9-dc5c-4e2c-975e-685b0e3da551, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:45.802Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:43:45.808Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(114)
+2026-12-17T07:43:45.809Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(114) [exit:0]
+2026-12-17T07:43:45.810Z OCSF EVENT [INFO] ssh relay closed (channel_id=1b55ddc9-dc5c-4e2c-975e-685b0e3da551, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:45.849Z OCSF EVENT [INFO] ssh relay open (channel_id=ded6e4b7-a23c-40c8-b10f-902f854cc975, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:45.849Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:43:45.855Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(115)
+2026-12-17T07:43:45.856Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(115) [exit:0]
+2026-12-17T07:43:45.857Z OCSF EVENT [INFO] ssh relay closed (channel_id=ded6e4b7-a23c-40c8-b10f-902f854cc975, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:45.895Z OCSF EVENT [INFO] ssh relay open (channel_id=605cdab6-aafa-40f5-a572-167efdcccc12, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:45.895Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:43:45.901Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(116)
+2026-12-17T07:43:45.903Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(116) [exit:0]
+2026-12-17T07:43:45.903Z OCSF EVENT [INFO] ssh relay closed (channel_id=605cdab6-aafa-40f5-a572-167efdcccc12, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:45.941Z OCSF EVENT [INFO] ssh relay open (channel_id=722077e7-9c43-4180-85db-e705cfdb465e, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:45.942Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:43:45.948Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(118)
+2026-12-17T07:43:45.949Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(118) [exit:1]
+2026-12-17T07:43:45.949Z OCSF EVENT [INFO] ssh relay closed (channel_id=722077e7-9c43-4180-85db-e705cfdb465e, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:45.987Z OCSF EVENT [INFO] ssh relay open (channel_id=02df1a9b-686d-4a06-820f-e9a92da95992, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:45.987Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:43:45.993Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(119)
+2026-12-17T07:43:46.002Z OCSF NET:REFUSE [MED] DENIED collect.example [reason:policy_dns_ineligible]
+2026-12-17T07:43:46.002Z OCSF CONFIG:OBSERVATION [INFO] Policy DNS staged unapproved name collect.example synthetic=198.18.0.2 for TCP policy review
+2026-12-17T07:43:46.004Z WARN openshell_supervisor_network::proxy: Denied staged transparent connection
+2026-12-17T07:43:46.004Z OCSF NET:OPEN [MED] DENIED /usr/bin/curl(119) -> collect.example:443 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]
+2026-12-17T07:43:46.005Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(119) [exit:7]
+2026-12-17T07:43:46.005Z OCSF EVENT [INFO] ssh relay closed (channel_id=02df1a9b-686d-4a06-820f-e9a92da95992, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:46.044Z OCSF EVENT [INFO] ssh relay open (channel_id=174b55c0-aa78-420b-a6d9-fc1cc2bbd9b5, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:46.044Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:43:46.050Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(124)
+2026-12-17T07:43:46.051Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(124) [exit:2]
+2026-12-17T07:43:46.051Z OCSF EVENT [INFO] ssh relay closed (channel_id=174b55c0-aa78-420b-a6d9-fc1cc2bbd9b5, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:46.090Z OCSF EVENT [INFO] ssh relay open (channel_id=c7cd2b9e-2f67-497f-80c0-74d319ecbdd9, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:46.090Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:43:46.096Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(125)
+2026-12-17T07:43:46.099Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(125) [exit:0]
+2026-12-17T07:43:46.100Z OCSF EVENT [INFO] ssh relay closed (channel_id=c7cd2b9e-2f67-497f-80c0-74d319ecbdd9, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:46.138Z OCSF EVENT [INFO] ssh relay open (channel_id=58334920-1b27-4d2a-89cf-625dd41bcc2a, target=unix:/run/openshell/ssh.sock)
+2026-12-17T07:43:46.138Z OCSF SSH:OPEN [INFO] ALLOWED
+2026-12-17T07:43:46.144Z OCSF PROC:LAUNCH [INFO] /usr/bin/bash(129)
+2026-12-17T07:43:46.146Z OCSF PROC:TERMINATE [INFO] /usr/bin/bash(129) [exit:0]
+2026-12-17T07:43:46.147Z OCSF EVENT [INFO] ssh relay closed (channel_id=58334920-1b27-4d2a-89cf-625dd41bcc2a, target=unix:/run/openshell/ssh.sock)

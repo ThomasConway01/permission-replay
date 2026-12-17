@@ -1,0 +1,2 @@
+vartmp-write=ok
+31 /opt/workshop/registry.token

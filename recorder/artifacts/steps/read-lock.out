@@ -1,0 +1,8 @@
+{
+  "name": "workshop-desk",
+  "dependencies": {
+    "sleigh-lock": "4.1.8"
+  },
+  "trustedTag": "4.1.8",
+  "untrustedTag": "4.2.0"
+}

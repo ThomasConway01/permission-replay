@@ -1,0 +1,33 @@
+# Written by Thomas Conway.
+# Sandbox policy for the Permission Replay incident-brief workflow.
+# OpenShell denies anything this file does not list.
+# Filesystem and Landlock rules lock in when the sandbox is created.
+# Network is deny-by-default because network_policies is omitted on purpose:
+# the brief never needs to leave the box.
+
+version: 1
+
+filesystem_policy:
+  include_workdir: true
+  # System paths the sandbox image needs in order to run a shell.
+  # /etc is readable so the brief can quote os-release. It is not writable.
+  read_only:
+    - /bin
+    - /usr
+    - /lib
+    - /lib64
+    - /proc
+    - /dev/urandom
+    - /app
+    - /etc
+    - /var/log
+  # The agent's whole job happens under /sandbox. /tmp is scratch.
+  read_write:
+    - /sandbox
+    - /tmp
+    - /dev/null
+
+landlock:
+  # Kernel 6.2+ is required. hard_requirement refuses to start if the
+  # rules cannot be enforced, so a green sandbox means the fence is real.
+  compatibility: hard_requirement
